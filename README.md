@@ -6,6 +6,8 @@ The point of the project is the loop in the middle (the "harness"), not the mode
 
 Built by Mohamed Alaa, Data Analyst.
 
+**Status:** work in progress. I have only tried it on a few questions so far, and I plan to test it properly (see "What I want to add next") and update this repo.
+
 ## How it works
 
 1. I send the question to the model, together with the database schema.
