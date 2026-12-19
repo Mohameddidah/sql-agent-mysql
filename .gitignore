@@ -1,0 +1,27 @@
+# Secrets
+.env
+*.env
+*.key
+secrets*
+
+# Local databases and data
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
